@@ -13,7 +13,7 @@ I'm a 17 year old security researcher interested in offensive security but focus
 
 **Focus:** Vulnerability Research · Exploit Development · Reverse Engineering
 
-**Skills:** Web Exploitation · Hardware & Firmware · Red Teaming
+**Skills:** Web Exploitation · Hardware & Firmware · Red Teaming · Software Defined Radio
 
 **Experience:**
 - Independent Security Research · HackerOne

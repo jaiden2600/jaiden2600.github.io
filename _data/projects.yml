@@ -1,0 +1,4 @@
+- name: webbuddy
+  url: https://github.com/jaiden2600/webbuddy
+  desc: Modular web application security testing framework with tons of built-in modules for recon and vulnerability checks, with an intelligence layer that ranks findings and builds target reports. 
+  role: Author
